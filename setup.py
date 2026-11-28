@@ -26,6 +26,11 @@ setup(
     author_email="1506289682@qq.com",
     description="Integrated WebRTC media and WebXR SDK",
     license="Apache-2.0",
+    url="https://github.com/AgilexOpensource/xr_media",
+    project_urls={
+        "Source": "https://github.com/AgilexOpensource/xr_media",
+        "Issues": "https://github.com/AgilexOpensource/xr_media/issues",
+    },
     python_requires=">=3.10",
     extras_require={
         "opencv": ["opencv-python-headless>=4.8"],
