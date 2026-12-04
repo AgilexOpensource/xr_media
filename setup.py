@@ -18,7 +18,8 @@ setup(
         (os.path.join("share", package_name, "static", "vendor"), glob("static/vendor/*")),
         (os.path.join("share", package_name, "scripts"), glob("scripts/*.sh")),
     ],
-    install_requires=["setuptools", "aiohttp", "aiortc", "av", "numpy"],
+    # aiortc completes ICE with cryptography 51.x but its DTLS handshake never finishes.
+    install_requires=["setuptools", "aiohttp", "aiortc", "av", "numpy", "cryptography<51"],
     zip_safe=True,
     maintainer="kehuanjack",
     maintainer_email="1506289682@qq.com",
